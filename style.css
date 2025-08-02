@@ -1,0 +1,67 @@
+.a1{
+  background-color:  aquamarine;
+  width: 1500px;
+  height: 40px;
+  text-align: center;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border: solid 2px red;
+  
+}
+.a2{
+  color: red;
+}
+.a3{
+  color: green;
+}
+.a4{
+  color: green;
+  background-color: yellow;
+  text-align: center;
+}
+.a5{
+  width: 1000px;
+}
+.a6{
+  color: green;
+
+}
+.a7{
+  background-color: black;
+  width: 1500px;
+  
+}
+.a8{
+  background-color: blue;
+  width: 300px;
+  height: 40px;
+  text-align: center;
+  color: white;
+
+}
+.box{
+  width: 1500px;
+  height: 150px;
+  border-collapse: collapse;
+  text-align: center;
+}
+  
+.b1{
+ background-color: green;
+ color: white;
+}
+.b2{
+  background-color: blue;
+  color: white;
+}
+.b3{
+  background-color: red;
+  color: white;
+
+}
+.b4{
+  background-color: black;
+  color: white;
+}
